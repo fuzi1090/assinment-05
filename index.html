@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<!-- 
+    tailwind play cdn -->
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+      <!-- font awesome cdn -->
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+      <!--nav bar-->
+    <div class="nav flex justify-between h-[100px] border-2 pl-10 pr-10">
+        <div class="flex items-center">
+            <img class="h-[52px]" src="/assets/logo.png" alt="">
+            <h1 class="ml-3 font-extrabold text-2xl text-[#006747]">Emergency <br> Service</h1>
+        </div>
+
+      <div class="flex space-x-15 pr-3">
+
+          <div class="flex items-center">
+            <h1 id="love-count">0</h1>
+             <img class="h-[22px] ml-2"src="/assets/heart.png" alt="">
+           
+        </div>
+
+          <div class="flex items-center">
+            <h1 id="coin-count">100</h1>
+            <img class="h-[22px] ml-2" src="/assets/coin.png" alt="">
+        </div>
+
+        <div class="flex items-center">
+           <p class=" rounded-xl h-[30px] w-14 items-center bg-[#00a63e] hover:bg-[#00a63e] hover:text-white transition"> <span id="copy-count"> 0</span> Copy </p>
+        </div>
+      </div>
+    </div>
+
+    <!--hero section-->
+
+    <section>
+      <div class="hiro text-center w-full h-[239px]  bg-gradient-to-r from-[#013223] via-[#006747] to-[#013223] ">
+       
+         <div class="flex justify-center p-3 ]">
+           <img class="h-[92px]" src="/assets/logo-dark.png" alt="">
+         </div>
+       
+         <h1 class="font-bold text-[40px]">Emergency Service Directory</h1>
+      
+         <p class="font-medium text-[20px]">Government Emergency Services at Your Fingertip – A Project by  Government of the People’s Republic of Bangladesh</p>
+     
+     
+    </section>
+   
+   <section class="bg-green-50 p-10">
+    
+  <!-- Card parent div -->
+    <div class=" grid grid-cols-4  gap-5 h-auto   ">
+
+      <!-- National emergency caird 1-->
+
+      <div class="">
+
+         <div class="border border-gray-200 rounded-2xl shadow-md 
+         p-4 bg-[#ffffff] hover:shadow-lg transition">
+    <!-- Icon + Favorite -->
+    <div class="flex justify-between items-center">
+      <div class="flex justify-center items-center rounded-lg bg-red-100 w-[60px] h-[60px]">
+        <img class="h-[32px] w-[32px]" src="/assets/emergency.png" alt="Fire Service">
+      </div>
+      <i id="" class="heart-icon fa-regular fa-heart cursor-pointer hover:text-red-600"></i>
+    </div>
+
+    <!-- Title + Subtitle -->
+    <div class="mt-4">
+      <h1 class="font-semibold text-lg">National Emergency Service</h1>
+      <p class="text-gray-500">National Emergency</p>
+    </div>
+
+    <!-- Number + Tag -->
+    <div class="mt-4">
+      <h1 class="text-3xl font-bold text-gray-800">999</h1>
+      <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-lg text-sm">All Civilian</span>
+    </div>
+
+    <!-- Buttons -->
+    <div class="flex gap-3 mt-5">
+      <button class="copy-btn flex-1 border rounded-xl h-[42px] flex items-center justify-center gap-2 hover:bg-slate-400 hover:text-white transition">
+        <i class="fa-solid fa-copy"></i> Copy
+      </button>
+      <button class="call-btn flex-1  rounded-xl h-[42px] flex items-center justify-center gap-2 bg-[#00a63e] hover:bg-[#00a63e] hover:text-white transition">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+
+        </div>
+     
+      
+
+        <!-- police card 2-->
+      <div class=" ">
+
+         <div class="border border-gray-200 rounded-2xl shadow-md
+         p-4 bg-[#ffffff] hover:shadow-lg transition">
+    <!-- Icon + Favorite -->
+    <div class="flex justify-between items-center">
+      <div class="flex justify-center items-center rounded-lg bg-red-100 w-[60px] h-[60px]">
+        <img class="h-[32px] w-[32px]" src="/assets/police.png" alt="Fire Service">
+      </div>
+      <i class=" heart-icon fa-regular fa-heart cursor-pointer hover:text-red-600"></i>
+    </div>
+
+    <!-- Title + Subtitle -->
+    <div class="mt-4">
+      <h1 class="font-semibold text-lg">Police Helpline Number</h1>
+      <p class="text-gray-500">Police</p>
+    </div>
+
+    <!-- Number + Tag -->
+    <div class="mt-4">
+      <h1 class="text-3xl font-bold text-gray-800">999</h1>
+      <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-lg text-sm">Police</span>
+    </div>
+
+    <!-- Buttons -->
+    <div class="flex gap-3 mt-5">
+      <button class="copy-btn flex-1 border rounded-xl h-[42px] flex items-center justify-center gap-2 hover:bg-slate-400 hover:text-white transition">
+        <i class="fa-solid fa-copy"></i> Copy
+      </button>
+      <button class="call-btn flex-1  rounded-xl h-[42px] flex items-center justify-center gap-2 bg-[#00a63e] hover:bg-[#00a63e] hover:text-white transition">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+  
+      </div>
+
+     
+          <!-- caird-3 ফায়ার সার্ভিস-->
+          
+            <div class=" ">
+
+         <div class="border border-gray-200 rounded-2xl shadow-md
+         p-4 bg-[#ffffff] hover:shadow-lg transition">
+    <!-- Icon + Favorite -->
+    <div class="flex justify-between items-center">
+      <div class="flex justify-center items-center rounded-lg bg-red-100 w-[60px] h-[60px]">
+        <img class="h-[32px] w-[32px]" src="/assets/fire-service.png" alt="Fire Service">
+      </div>
+      <i class="heart-icon fa-regular fa-heart cursor-pointer hover:text-red-600"></i>
+    </div>
+
+    <!-- Title + Subtitle -->
+    <div class="mt-4">
+      <h1 class="font-semibold text-lg">Fire Service Number</h1>
+      <p class="text-gray-500">Fire Service</p>
+    </div>
+
+    <!-- Number + Tag -->
+    <div class="mt-4">
+      <h1 class="text-3xl font-bold text-gray-800">999</h1>
+      <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-lg text-sm">Fire</span>
+    </div>
+
+    <!-- Buttons -->
+    <div class="flex gap-3 mt-5">
+      <button class="copy-btn flex-1 border rounded-xl h-[42px] flex items-center justify-center gap-2 hover:bg-slate-400 hover:text-white transition">
+        <i class="fa-solid fa-copy"></i> Copy
+      </button>
+      <button class="call-btn flex-1  rounded-xl h-[42px] flex items-center justify-center gap-2 bg-[#00a63e] hover:bg-[#00a63e] hover:text-white transition">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+      </div>
+          
+           <!-- call history bar -->
+
+      <div class=" row-span-3 bg-[#ffffff] rounded-2xl">
+        
+        <div  class="flex justify-between p-4">
+  
+          <h1><i class="fa-solid fa-clock-rotate-left"></i> Call History</h1>
+       <button id="clear-call" class="bg-[#00a63e] rounded-2xl w-20 h-8">Clear</button>
+        </div>
+ 
+        <div id="call-info" class="flex justify-between bg-[#E3E3E3] rounded-2xl p-5 m-3 h-20">
+          <div class="">
+            <h1 id="call-name" class="font-semibold">Fire Service Number</h1>
+            
+            <p id="call-number" class="">999</p>
+
+          </div>
+          <div class="flex justify-center items-center">
+            <p class="text-lg">11:36:58 AM</p>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- card Ambulance Service-->
+
+     
+
+       <div>
+         <div class=" ">
+
+         <div class="border border-gray-200 rounded-2xl shadow-md
+         p-4 bg-[#ffffff] hover:shadow-lg transition">
+    <!-- Icon + Favorite -->
+    <div class="flex justify-between items-center">
+      <div class="flex justify-center items-center rounded-lg bg-red-100 w-[60px] h-[60px]">
+        <img class="h-[32px] w-[32px]" src="/assets/ambulance.png" alt="ambulance">
+      </div>
+      <i class="heart-icon fa-regular fa-heart cursor-pointer hover:text-red-600"></i>
+    </div>
+
+    <!-- Title + Subtitle -->
+    <div class="mt-4">
+      <h1 class="font-semibold text-lg">Ambulance Service</h1>
+      <p class="text-gray-500">Ambulance</p>
+    </div>
+
+    <!-- Number + Tag -->
+    <div class="mt-4">
+      <h1 class="text-3xl font-bold text-gray-800">1994-999999</h1>
+      <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-lg text-sm">Health</span>
+    </div>
+
+    <!-- Buttons -->
+    <div class="flex gap-3 mt-5">
+      <button class="copy-btn flex-1 border rounded-xl h-[42px] flex items-center justify-center gap-2 hover:bg-slate-400 hover:text-white transition">
+        <i class="fa-solid fa-copy"></i> Copy
+      </button>
+      <button class="call-btn flex-1  rounded-xl h-[42px] flex items-center justify-center gap-2 bg-[#00a63e] hover:bg-[#00a63e] hover:text-white transition">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+      </div>
+       </div>
+      
+
+
+      <!--Women & Child Helpline-->
+
+      <div class=" ">
+
+       <div class=" ">
+
+         <div class="border border-gray-200 rounded-2xl shadow-md
+         p-4 bg-[#ffffff] hover:shadow-lg transition">
+    <!-- Icon + Favorite -->
+    <div class="flex justify-between items-center">
+      <div class="flex justify-center items-center rounded-lg bg-red-100 w-[60px] h-[60px]">
+        <img class="h-[32px] w-[32px]" src="/assets/emergency.png" alt="Fire Service">
+      </div>
+      <i class="heart-icon fa-regular fa-heart cursor-pointer hover:text-red-600"></i>
+    </div>
+
+    <!-- Title + Subtitle -->
+    <div class="mt-4">
+      <h1 class="font-semibold text-lg">Women & Child Helpline</h1>
+      <p class="text-gray-500">Women & Child Helpline</p>
+    </div>
+
+    <!-- Number + Tag -->
+    <div class="mt-4">
+      <h1 class="text-3xl font-bold text-gray-800">109</h1>
+      <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-lg text-sm">Help</span>
+    </div>
+
+    <!-- Buttons -->
+    <div class="flex gap-3 mt-5">
+      <button class="copy-btn flex-1 border rounded-xl h-[42px] flex items-center justify-center gap-2 hover:bg-slate-400 hover:text-white transition">
+        <i class="call-btn fa-solid fa-copy"></i> Copy
+      </button>
+      <button class="call-btn flex-1  rounded-xl h-[42px] flex items-center justify-center gap-2 bg-[#00a63e] hover:bg-[#00a63e] hover:text-white transition">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+      </div>
+      </div>
+
+
+        <!--Anti-Corruption Helpline-->
+
+
+      <div class=" ">
+        <div class=" ">
+
+         <div class="border border-gray-200 rounded-2xl shadow-md
+         p-4 bg-[#ffffff] hover:shadow-lg transition">
+    <!-- Icon + Favorite -->
+    <div class="flex justify-between items-center">
+      <div class="flex justify-center items-center rounded-lg bg-red-100 w-[60px] h-[60px]">
+        <img class="h-[32px] w-[32px]" src="/assets/emergency.png" alt="Fire Service">
+      </div>
+      <i class="heart-icon fa-regular fa-heart cursor-pointer hover:text-red-600"></i>
+    </div>
+
+    <!-- Title + Subtitle -->
+    <div class="mt-4">
+      <h1 class="font-semibold text-lg">Anti-Corruption Helpline</h1>
+      <p class="text-gray-500">Anti-Corruption</p>
+    </div>
+
+    <!-- Number + Tag -->
+    <div class="mt-4">
+      <h1 class="text-3xl font-bold text-gray-800">106</h1>
+      <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-lg text-sm">Govt</span>
+    </div>
+
+    <!-- Buttons -->
+    <div class="flex gap-3 mt-5">
+      <button class="copy-btn flex-1 border rounded-xl h-[42px] flex items-center justify-center gap-2 hover:bg-slate-400 hover:text-white transition">
+        <i class="fa-solid fa-copy"></i> Copy
+      </button>
+      <button class="call-btn flex-1  rounded-xl h-[42px] flex items-center justify-center gap-2 bg-[#00a63e] hover:bg-[#00a63e] hover:text-white transition">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+      </div>
+      </div>
+
+        <!--Electricity Helpline-->
+      
+      <div class="">
+
+        <div class=" ">
+
+         <div class="border border-gray-200 rounded-2xl shadow-md
+         p-4 bg-[#ffffff] hover:shadow-lg transition">
+    <!-- Icon + Favorite -->
+    <div class="flex justify-between items-center">
+      <div class="flex justify-center items-center rounded-lg bg-red-100 w-[60px] h-[60px]">
+        <img class="h-[32px] w-[32px]" src="/assets/emergency.png" alt="Fire Service">
+      </div>
+      <i class="heart-icon fa-regular fa-heart cursor-pointer hover:text-red-600"></i>
+    </div>
+
+    <!-- Title + Subtitle -->
+    <div class="mt-4">
+      <h1 class="font-semibold text-lg">Electricity Helpline</h1>
+      <p class="text-gray-500">Electricity Outage</p>
+    </div>
+
+    <!-- Number + Tag -->
+    <div class="mt-4">
+      <h1 class="text-3xl font-bold text-gray-800">16216</h1>
+      <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-lg text-sm">Electricity</span>
+    </div>
+
+    <!-- Buttons -->
+    <div class="flex gap-3 mt-5">
+      <button class="copy-btn flex-1 border rounded-xl h-[42px] flex items-center justify-center gap-2 hover:bg-slate-400 hover:text-white transition">
+        <i class="fa-solid fa-copy"></i> Copy
+      </button>
+      <button class="call-btn flex-1  rounded-xl h-[42px] flex items-center justify-center gap-2 bg-[#00a63e] hover:bg-[#00a63e] hover:text-white transition">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+      </div>
+      </div>
+
+
+          <!--Brac Helpline-->
+
+
+      <div class="">
+
+        <div class=" ">
+
+         <div class="border border-gray-200 rounded-2xl shadow-md
+         p-4 bg-[#ffffff] hover:shadow-lg transition">
+    <!-- Icon + Favorite -->
+    <div class="flex justify-between items-center">
+      <div class="flex justify-center items-center rounded-lg bg-red-100 w-[60px] h-[60px]">
+        <img class="h-[32px] w-[32px]" src="/assets/emergency.png" alt="Fire Service">
+      </div>
+      <i class="heart-icon fa-regular fa-heart cursor-pointer hover:text-red-600"></i>
+    </div>
+
+    <!-- Title + Subtitle -->
+    <div class="mt-4">
+      <h1 class="font-semibold text-lg">Brac Helpline</h1>
+      <p class="text-gray-500">Brac</p>
+    </div>
+
+    <!-- Number + Tag -->
+    <div class="mt-4">
+      <h1 class="text-3xl font-bold text-gray-800">16445</h1>
+      <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-lg text-sm">NGO</span>
+    </div>
+
+    <!-- Buttons -->
+    <div class="flex gap-3 mt-5">
+      <button class="copy-btn flex-1 border rounded-xl h-[42px] flex items-center justify-center gap-2 hover:bg-slate-400 hover:text-white transition">
+        <i class="fa-solid fa-copy"></i> Copy
+      </button>
+      <button class="call-btn flex-1  rounded-xl h-[42px] flex items-center justify-center gap-2 bg-[#00a63e] hover:bg-[#00a63e] hover:text-white transition">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+      </div>
+      </div>
+
+      <!--Bangladesh Railway Helpline-->
+
+      <div class=" ">
+
+        <div class=" ">
+
+         <div class="border border-gray-200 rounded-2xl shadow-md
+         p-4 bg-[#ffffff] hover:shadow-lg transition">
+    <!-- Icon + Favorite -->
+    <div class="flex justify-between items-center">
+      <div class="flex justify-center items-center rounded-lg bg-red-100 w-[60px] h-[60px]">
+        <img class="h-[32px] w-[32px]" src="/assets/emergency.png" alt="Fire Service">
+      </div>
+      <i class="heart-icon fa-regular fa-heart cursor-pointer hover:text-red-600"></i>
+    </div>
+
+    <!-- Title + Subtitle -->
+    <div class="mt-4">
+      <h1 class="font-semibold text-lg">Bangladesh Railway Helpline </h1>
+      <p class="text-gray-500">Bangladesh Railway</p>
+    </div>
+
+    <!-- Number + Tag -->
+    <div class="mt-4">
+      <h1 class="text-3xl font-bold text-gray-800">163</h1>
+      <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-lg text-sm">Travel</span>
+    </div>
+
+    <!-- Buttons -->
+    <div class="flex gap-3 mt-5">
+      <button class="copy-btn flex-1 border rounded-xl h-[42px] flex items-center justify-center gap-2 hover:bg-slate-400 hover:text-white transition">
+        <i class="fa-solid fa-copy"></i> Copy
+      </button>
+      <button class="call-btn flex-1  rounded-xl h-[42px] flex items-center justify-center gap-2 bg-[#00a63e] hover:bg-[#00a63e] hover:text-white transition">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+      </div>
+      </div> 
+
+  
+    
+    
+
+
+
+    </div>
+    
+
+
+    
+  
+   </section>
+
+
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
